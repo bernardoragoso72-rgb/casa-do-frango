@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; worker-src 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Casa do Frango — Frango e produtos de frango com qualidade</title>
+<meta name="description" content="Casa do Frango: frango inteiro, cortes de frango, filé, coxa e sobrecoxa, asas e muito mais. Confira produtos, ofertas e faça seu pedido.">
+<meta name="theme-color" content="#B51F24">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Casa do Frango">
+<meta property="og:title" content="Casa do Frango — Frango e produtos de frango com qualidade">
+<meta property="og:description" content="Casa do Frango: frango inteiro, cortes de frango, filé, coxa e sobrecoxa, asas e muito mais. Confira produtos, ofertas e faça seu pedido.">
+<meta property="og:url" content="https://bernardoragoso72-rgb.github.io/casa-do-frango/">
+<meta property="og:image" content="https://bernardoragoso72-rgb.github.io/casa-do-frango/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=932dd613a4">
+<script src="config.js?v=3efde7df04"></script>
+<script type="module" src="assets/site.js?v=48f1a012b5"></script>
+</head>
+<body data-page="home">
+<a class="skip" href="#page">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="topbar"><div class="wrap topbar-row"><span id="open-status" class="open-status" hidden></span><span class="topbar-links"><a href="acompanhar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Acompanhar pedido</a><a href="perguntas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><path d="M12 17v.5"/></svg>Dúvidas</a></span></div></div>
+  <div class="wrap header-row">
+    <a class="brand" href="./" aria-label="Casa do Frango — página inicial"><img src="img/logo-640.webp" alt="Casa do Frango" width="640" height="208"></a>
+    <nav class="main-nav" aria-label="Principal"><ul><li><a href="./" aria-current="page">Início</a></li><li><a href="produtos.html">Produtos</a></li><li><a href="ofertas.html">Ofertas</a></li><li><a href="sobre.html">Sobre nós</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
+    <div class="header-actions">
+      <button class="hbtn hide-sm" type="button" data-open-chat aria-label="Abrir atendimento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H8l-4 4Z"/></svg><span class="hbtn-text">Atendimento</span></button>
+      <a class="hbtn cart-btn" href="carrinho.html" data-cart-label aria-label="Carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.7l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6"/></svg><span class="hbtn-text">Carrinho</span><span class="cart-count" data-cart-count hidden>0</span></a>
+      <button class="hbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav class="mobile-nav-panel" aria-label="Menu">
+      <ul><li><a href="./" aria-current="page">Início</a></li><li><a href="produtos.html">Produtos</a></li><li><a href="ofertas.html">Ofertas</a></li><li><a href="sobre.html">Sobre nós</a></li><li><a href="contato.html">Contato</a></li>
+        <li><a href="categorias.html">Categorias</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="perguntas.html">Perguntas frequentes</a></li>
+        <li><a href="acompanhar.html">Acompanhar pedido</a></li>
+        <li><a href="#" data-open-chat>Atendimento</a></li>
+        <li><a href="carrinho.html">Carrinho <span class="cart-count inline" data-cart-count hidden>0</span></a></li></ul>
+    </nav>
+  </div>
+</header>
+<div id="site-notices"></div>
+<main id="page" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <img class="hero-logo" src="img/logo-640.webp" alt="Casa do Frango" width="640" height="208">
+      <h1 id="hero-title">CASA DO FRANGO — QUALIDADE E SABOR EM CADA ESCOLHA.</h1>
+      <p id="hero-text" class="hero-text">Conheça nossos produtos, confira nossas ofertas e encontre tudo o que você procura na Casa do Frango.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold btn-lg" href="produtos.html">VER PRODUTOS<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="btn btn-outline-light btn-lg" id="hero-contact" href="contato.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H8l-4 4Z"/></svg>FALE CONOSCO</a>
+      </div>
+    </div>
+    <figure class="hero-photo" id="hero-photo" hidden></figure>
+  </div>
+  <div class="hero-plank" aria-hidden="true"></div>
+</section>
+
+<section class="section" aria-labelledby="feat-title">
+  <div class="wrap">
+    <div class="section-head"><h2 class="section-title" id="feat-title">DESTAQUES DA CASA</h2><a class="link-more" href="produtos.html">Ver todos<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div>
+    <div class="grid" id="featured" aria-live="polite"><div class="pcard skeleton" aria-hidden="true"><div class="sk-media"></div><div class="pcard-body"><div class="sk-line"></div><div class="sk-line short"></div></div></div><div class="pcard skeleton" aria-hidden="true"><div class="sk-media"></div><div class="pcard-body"><div class="sk-line"></div><div class="sk-line short"></div></div></div><div class="pcard skeleton" aria-hidden="true"><div class="sk-media"></div><div class="pcard-body"><div class="sk-line"></div><div class="sk-line short"></div></div></div></div>
+  </div>
+</section>
+
+<section class="section section-cream" id="home-cats" hidden aria-labelledby="cats-title">
+  <div class="wrap">
+    <div class="section-head"><h2 class="section-title" id="cats-title">CATEGORIAS</h2><a class="link-more" href="categorias.html">Todas as categorias<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div>
+    <div class="cat-chips" id="home-cats-list"></div>
+  </div>
+</section>
+
+<section class="section section-red" id="offers" hidden aria-labelledby="offers-title">
+  <div class="wrap">
+    <div class="section-head"><h2 class="section-title light" id="offers-title">OFERTAS ESPECIAIS</h2><a class="link-more light" href="ofertas.html">Ver ofertas<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></div>
+    <div class="grid" id="offers-grid"></div>
+  </div>
+</section>
+
+<section class="section about" aria-labelledby="about-title">
+  <div class="wrap about-inner">
+    <div class="about-media" id="about-media"><img src="img/logo-640.webp" alt="" width="640" height="208" loading="lazy"></div>
+    <div class="about-copy">
+      <h2 class="section-title" id="about-title">CONHEÇA A CASA DO FRANGO</h2>
+      <div id="about-text" class="prose"></div>
+      <div class="about-cta"><a class="btn btn-primary" href="sobre.html">Sobre nós</a><a class="btn btn-ghost" href="contato.html">Fale conosco</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tight help-band">
+  <div class="wrap help-inner">
+    <div><h2>Como podemos ajudar?</h2><p>Tire dúvidas sobre produtos, ofertas, entrega e pedidos.</p></div>
+    <div class="help-cta"><button class="btn btn-gold" type="button" data-open-chat><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H8l-4 4Z"/></svg>Abrir atendimento</button><a class="btn btn-outline-light" href="acompanhar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2Z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Acompanhar pedido</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-plank" aria-hidden="true"></div>
+  <div class="wrap footer-grid">
+    <div class="fcol fbrand"><img src="img/logo-640.webp" alt="Casa do Frango" width="640" height="208" loading="lazy"><p id="footer-desc"></p></div>
+    <div class="fcol"><h2 class="fh">Navegação</h2><ul class="flist">
+      <li><a href="./">Início</a></li><li><a href="produtos.html">Produtos</a></li><li><a href="categorias.html">Categorias</a></li><li><a href="ofertas.html">Ofertas</a></li>
+      <li><a href="sobre.html">Sobre nós</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="perguntas.html">Perguntas frequentes</a></li><li><a href="acompanhar.html">Acompanhar pedido</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+    <div id="footer-info" class="footer-info"></div>
+  </div>
+  <div class="wrap footer-bottom"><p>© <span id="footer-year"></span> Casa do Frango. Todos os direitos reservados.</p><p><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="admin/" rel="nofollow">Área restrita</a></p></div>
+</footer>
+</body>
+</html>

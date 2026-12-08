@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Sitemap: https://bernardoragoso72-rgb.github.io/casa-do-frango/sitemap.xml

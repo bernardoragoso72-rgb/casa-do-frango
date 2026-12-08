@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Foto do produto em breve">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF5E4"/><stop offset="1" stop-color="#FBE6C2"/></linearGradient>
+    <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#E6A928" opacity=".35"/></pattern>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <rect width="400" height="300" fill="url(#d)"/>
+  <circle cx="200" cy="132" r="74" fill="#FFC928" opacity=".55"/>
+  <g transform="translate(200 132) rotate(-35)">
+    <path d="M-12 18 L-12 52 Q-12 60 -20 62 Q-30 64 -28 74 Q-26 82 -16 78 Q-8 86 0 80 Q8 86 16 78 Q26 82 28 74 Q30 64 20 62 Q12 60 12 52 L12 18 Z" fill="#FFF5E4" stroke="#713B22" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M0 -62 C40 -62 52 -22 40 4 C30 26 -30 26 -40 4 C-52 -22 -40 -62 0 -62 Z" fill="#C8792F" stroke="#713B22" stroke-width="5"/>
+    <path d="M-18 -40 C-8 -48 10 -48 18 -40" fill="none" stroke="#FFE3A3" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  </g>
+  <text x="200" y="250" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="20" font-weight="700" fill="#713B22">Foto em breve</text>
+</svg>

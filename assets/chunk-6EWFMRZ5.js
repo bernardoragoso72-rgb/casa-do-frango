@@ -1,0 +1,4 @@
+import{E as n,H as c,O as p,c as e}from"./chunk-BL36JTFB.js";import"./chunk-VOUWBP4Z.js";function i(o){let r=n("#cats"),t=o.categories.map(a=>({c:a,n:o.products.filter(s=>s.category_id===a.id).length})).filter(a=>a.n>0);r.innerHTML=t.length?t.map(({c:a,n:s})=>`<a class="catcard" href="produtos.html?categoria=${encodeURIComponent(a.slug)}">
+      ${c(a.image_path,a.name,{cls:"catcard-img"})}
+      <span class="catcard-body"><span class="catcard-name">${e(a.name)}</span><span class="catcard-count">${s} ${s===1?"produto":"produtos"}</span>
+      ${a.description?`<span class="catcard-desc">${e(a.description)}</span>`:""}</span></a>`).join(""):p("Categorias em breve","Ainda n\xE3o h\xE1 categorias com produtos cadastrados.",'<a class="btn btn-primary" href="produtos.html">Ver produtos</a>'),r.classList.toggle("is-empty",!t.length)}export{i as render};

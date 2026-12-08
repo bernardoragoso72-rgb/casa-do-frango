@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; worker-src 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Entrar no painel | Casa do Frango</title>
+<meta name="description" content="Área restrita da Casa do Frango.">
+<meta name="theme-color" content="#B51F24">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Casa do Frango">
+<meta property="og:title" content="Entrar no painel | Casa do Frango">
+<meta property="og:description" content="Área restrita da Casa do Frango.">
+<meta property="og:url" content="https://bernardoragoso72-rgb.github.io/casa-do-frango/">
+<meta property="og:image" content="https://bernardoragoso72-rgb.github.io/casa-do-frango/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preload" href="../fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../admin/assets/admin.css?v=510879b543">
+<script src="../config.js?v=3efde7df04"></script>
+<meta name="robots" content="noindex, nofollow">
+<script type="module" src="assets/login.js?v=5bb5024c7f"></script>
+</head>
+<body data-page="login" class="admin">
+<main class="auth-wrap" id="main">
+  <div class="auth-card">
+    <img class="auth-logo" src="../img/logo-640.webp" alt="Casa do Frango" width="640" height="208">
+    <h1>Painel administrativo</h1>
+    <p class="muted">Área restrita à equipe autorizada da Casa do Frango.</p>
+    <div id="msg" role="alert"></div>
+    <form id="login" novalidate>
+      <div class="field"><label for="email">E-mail</label><input class="input" id="email" name="email" type="email" autocomplete="username" required maxlength="200"></div>
+      <div class="field"><label for="password">Senha</label><input class="input" id="password" name="password" type="password" autocomplete="current-password" required maxlength="200"></div>
+      <button class="btn btn-primary btn-block" type="submit" id="submit">Entrar</button>
+    </form>
+    <p class="auth-links"><button class="btn-link" type="button" id="forgot">Esqueci minha senha</button> · <button class="btn-link" type="button" id="signup-open">Criar conta da equipe</button></p>
+    <form id="reset" hidden novalidate>
+      <div class="field"><label for="remail">E-mail para recuperar a senha</label><input class="input" id="remail" type="email" autocomplete="username" required maxlength="200"></div>
+      <button class="btn btn-ghost" type="submit">Enviar link de recuperação</button>
+    </form>
+    <form id="signup" hidden novalidate>
+      <p class="small muted">Crie sua conta e envie o código de acesso que vai aparecer ao dono da loja. Ele libera o seu acesso em Configurações → Equipe.</p>
+      <div class="field"><label for="semail">E-mail</label><input class="input" id="semail" type="email" autocomplete="username" required maxlength="200"></div>
+      <div class="field"><label for="spass">Senha (mínimo 10 caracteres)</label><input class="input" id="spass" type="password" autocomplete="new-password" required maxlength="200"></div>
+      <button class="btn btn-ghost" type="submit">Criar conta</button>
+    </form>
+    <section id="noaccess" hidden>
+      <div id="na-body"></div>
+      <button class="btn btn-ghost btn-block" type="button" id="na-out">Sair desta conta</button>
+    </section>
+    <p class="back"><a href="../">← Voltar ao site</a></p>
+  </div>
+</main>
+
+</body>
+</html>

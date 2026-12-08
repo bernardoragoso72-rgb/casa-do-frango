@@ -1,0 +1,1 @@
+var e="cf-meus-pedidos";function o(){try{let r=JSON.parse(localStorage.getItem(e)||"[]");return Array.isArray(r)?r:[]}catch{return[]}}function n(r){let t=[r,...o().filter(c=>c.number!==r.number)].slice(0,10);try{localStorage.setItem(e,JSON.stringify(t))}catch{}}export{o as a,n as b};
